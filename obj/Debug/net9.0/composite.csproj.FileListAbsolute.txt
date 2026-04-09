@@ -1,0 +1,15 @@
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.AssemblyInfoInputs.cache
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.AssemblyInfo.cs
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.csproj.CoreCompileInputs.cache
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.sourcelink.json
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.dll
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\refint\composite.dll
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.pdb
+C:\Users\andr\Desktop\composite\bin\Debug\net9.0\composite.exe
+C:\Users\andr\Desktop\composite\bin\Debug\net9.0\composite.deps.json
+C:\Users\andr\Desktop\composite\bin\Debug\net9.0\composite.runtimeconfig.json
+C:\Users\andr\Desktop\composite\bin\Debug\net9.0\composite.dll
+C:\Users\andr\Desktop\composite\bin\Debug\net9.0\composite.pdb
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\composite.genruntimeconfig.cache
+C:\Users\andr\Desktop\composite\obj\Debug\net9.0\ref\composite.dll
